@@ -173,6 +173,12 @@ export function renderSiteVerification(site) {
   return `\n  <meta name="google-site-verification" content="${esc(token)}" />`;
 }
 
+export function renderCloudflareAnalytics(site) {
+  const token = (site.cloudflareAnalyticsToken || "").trim();
+  if (!token) return "";
+  return "\n  <script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{\"token\": \"" + esc(token) + "\"}'></script>";
+}
+
 export function renderTravelpayoutsDrive(site) {
   const snippet = (site.travelpayoutsDriveScript || "").trim();
   if (!snippet) return "";
@@ -295,7 +301,7 @@ export function renderLayout({
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(description)}">
   <link rel="stylesheet" href="/assets/styles.css">
-  ${jsonLd.length ? renderJsonLd(jsonLd) : ""}${renderGa4(site)}${renderTravelpayoutsDrive(site)}
+  ${jsonLd.length ? renderJsonLd(jsonLd) : ""}${renderGa4(site)}${renderCloudflareAnalytics(site)}${renderTravelpayoutsDrive(site)}
 </head>
 <body>
   <header class="site-header">
@@ -308,6 +314,7 @@ export function renderLayout({
         <a href="/">Visa Checker</a>
         <a href="/passports/">Passports</a>
         <a href="/destinations/">Destinations</a>
+        <a href="/guides/">Guides</a>
         <a href="/about/">About</a>
       </nav>
     </div>
@@ -324,6 +331,7 @@ export function renderLayout({
       <div class="footer-links">
         <a href="/passports/">All 199 Passports</a>
         <a href="/destinations/">All 199 Destinations</a>
+        <a href="/guides/">Travel Guides (ESTA, ETA, ETIAS &amp; more)</a>
         <a href="/about/">About &amp; Methodology</a>
         <a href="/disclaimer/">Disclaimer &amp; Affiliate Disclosure</a>
         <a href="/privacy/">Privacy Policy</a>

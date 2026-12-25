@@ -12,6 +12,7 @@ import {
   renderLayout,
   slugify,
 } from "./lib/templates.mjs";
+import { buildGuides, renderFeaturedGuidesSection } from "./lib/guides.mjs";
 import { APP_JS, STYLES_CSS, makeOgSvg } from "./lib/assets.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -259,6 +260,8 @@ async function main() {
         .join("")}
     </div>
   </section>
+
+${renderFeaturedGuidesSection()}
 
   <section class="card">
     <h2>Browse by Passport</h2>
@@ -791,11 +794,15 @@ async function main() {
     );
   }
 
+  // 7b. High-intent guides: /guides/ hub + 6 guide pages
+  const guideUrls = await buildGuides({ site, affiliates, writePage });
+
   // 8. Sitemaps & robots.txt
   const coreUrls = [
     { path: "/", freq: "weekly", prio: "1.0" },
     { path: "/passports/", freq: "weekly", prio: "0.9" },
     { path: "/destinations/", freq: "weekly", prio: "0.9" },
+    ...guideUrls,
     { path: "/about/", freq: "monthly", prio: "0.4" },
     { path: "/disclaimer/", freq: "monthly", prio: "0.3" },
     { path: "/privacy/", freq: "monthly", prio: "0.3" },
