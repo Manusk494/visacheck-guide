@@ -173,6 +173,12 @@ export function renderSiteVerification(site) {
   return `\n  <meta name="google-site-verification" content="${esc(token)}" />`;
 }
 
+export function renderTravelpayoutsDrive(site) {
+  const snippet = (site.travelpayoutsDriveScript || "").trim();
+  if (!snippet) return "";
+  return "\n  " + snippet;
+}
+
 export function renderJsonLd(objects) {
   return objects
     .map((obj) => `<script type="application/ld+json">${JSON.stringify(obj)}</script>`)
@@ -289,7 +295,7 @@ export function renderLayout({
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(description)}">
   <link rel="stylesheet" href="/assets/styles.css">
-  ${jsonLd.length ? renderJsonLd(jsonLd) : ""}${renderGa4(site)}
+  ${jsonLd.length ? renderJsonLd(jsonLd) : ""}${renderGa4(site)}${renderTravelpayoutsDrive(site)}
 </head>
 <body>
   <header class="site-header">
