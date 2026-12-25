@@ -1,0 +1,13 @@
+{
+  "name": "visacheck-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static programmatic SEO passport & travel visa requirements checker",
+  "scripts": {
+    "fetch-data": "node scripts/fetch-data.mjs",
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "rebuild": "node scripts/fetch-data.mjs && node scripts/build.mjs && node scripts/verify.mjs"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "disclosureShort": "Some links on this page are affiliate links. If you book or apply through them, we may earn a small commission at no extra cost to you.",
+  "partners": {
+    "ivisa": {
+      "enabled": true,
+      "name": "iVisa",
+      "category": "visa",
+      "badge": "Online Visa Assistance",
+      "headline": "Apply for your travel visa or eTA online",
+      "description": "Guided online application review and submission support for tourist visas, e-Visas, and electronic travel authorizations (eTA/ESTA).",
+      "cta": "Check Application Options on iVisa",
+      "url": "https://www.ivisa.com/",
+      "affiliateUrl": "",
+      "signupUrl": "https://www.ivisa.com/affiliates"
+    },
+    "airalo": {
+      "enabled": true,
+      "name": "Airalo",
+      "category": "esim",
+      "badge": "Travel eSIM",
+      "headline": "Stay connected on arrival with an eSIM",
+      "description": "Install a local or regional data eSIM before you fly — no physical SIM swap or airport roaming fees.",
+      "cta": "Browse Airalo eSIM Plans",
+      "url": "https://www.airalo.com/",
+      "affiliateUrl": "",
+      "signupUrl": "https://www.airalo.com/blog/airalo-affiliate-program-faqs"
+    },
+    "saily": {
+      "enabled": true,
+      "name": "Saily",
+      "category": "esim",
+      "badge": "Travel eSIM",
+      "headline": "Alternative travel eSIM data plans",
+      "description": "Flexible prepaid international eSIM plans built by the team behind NordVPN, covering 150+ destinations.",
+      "cta": "Check Saily Data Plans",
+      "url": "https://saily.com/",
+      "affiliateUrl": "",
+      "signupUrl": "https://www.travelpayouts.com/en/offers/saily-partner-program/"
+    },
+    "safetywing": {
+      "enabled": true,
+      "name": "SafetyWing",
+      "category": "insurance",
+      "badge": "Travel Medical Insurance",
+      "headline": "Travel medical coverage for international trips",
+      "description": "Flexible international travel medical insurance covering emergency medical care, trip delays, and lost checked luggage.",
+      "cta": "Get a SafetyWing Quote",
+      "url": "https://safetywing.com/nomad-insurance",
+      "affiliateUrl": "",
+      "signupUrl": "https://www.safetywing.com/ambassador"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "brandName": "VisaCheck Guide",
+  "tagline": "Instant Travel Visa Requirements Checker for 199 Passports",
+  "baseUrl": "https://visacheck-guide.pages.dev",
+  "contactEmail": "hello@visacheck-guide.example",
+  "ga4MeasurementId": "",
+  "dataSourceName": "passport-index-data (Passport Index)",
+  "dataSourceUrl": "https://github.com/imorte/passport-index-data",
+  "datasetUpdated": "2026-12-23",
+  "defaultOgImage": "/assets/og-default.svg"
+}
