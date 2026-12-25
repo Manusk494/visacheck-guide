@@ -3,7 +3,7 @@
   "tagline": "Instant Travel Visa Requirements Checker for 199 Passports",
   "baseUrl": "https://visacheck-guide.pages.dev",
   "contactEmail": "hello@visacheck-guide.example",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-0PK2KV7ZYJ",
   "googleSiteVerification": "omSQk7uiSi_MngzuaxlVZwIR7YXs12uWQGlfssJesxQ",
   "dataSourceName": "passport-index-data (Passport Index)",
   "dataSourceUrl": "https://github.com/imorte/passport-index-data",
