@@ -167,6 +167,12 @@ export function renderGa4(site) {
   </script>`;
 }
 
+export function renderSiteVerification(site) {
+  const token = (site.googleSiteVerification || "").trim();
+  if (!token) return "";
+  return `\n  <meta name="google-site-verification" content="${esc(token)}" />`;
+}
+
 export function renderJsonLd(objects) {
   return objects
     .map((obj) => `<script type="application/ld+json">${JSON.stringify(obj)}</script>`)
@@ -268,7 +274,7 @@ export function renderLayout({
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="utf-8">${renderSiteVerification(site)}
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">

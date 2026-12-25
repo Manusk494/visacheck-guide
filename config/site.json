@@ -4,6 +4,7 @@
   "baseUrl": "https://visacheck-guide.pages.dev",
   "contactEmail": "hello@visacheck-guide.example",
   "ga4MeasurementId": "",
+  "googleSiteVerification": "omSQk7uiSi_MngzuaxlVZwIR7YXs12uWQGlfssJesxQ",
   "dataSourceName": "passport-index-data (Passport Index)",
   "dataSourceUrl": "https://github.com/imorte/passport-index-data",
   "datasetUpdated": "2026-12-23",
